@@ -1,0 +1,6 @@
+{
+  "name": "BEVGRU — Zero Sugar Functional Drinks",
+  "description": "Full-viewport interactive flavour slider hero for BEVGRU featuring Hubba Grape, Lemon Love, Poppy Passion Fruit, and Snappy Apple.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
