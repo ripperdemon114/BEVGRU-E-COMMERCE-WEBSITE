@@ -19,6 +19,21 @@ export function CanSprite({
   const widthPx = box.w * scale;
   const sheetPx = 2048 * scale;
 
+  if (itemIndex === 0) {
+    return (
+      <div
+        className={`shrink-0 bg-no-repeat ${className}`}
+        style={{
+          width: `${widthPx}px`,
+          height: `${heightPx}px`,
+          backgroundImage: `url(${flavour.canUrl})`,
+          backgroundSize: '100% 100%',
+        }}
+        aria-hidden="true"
+      />
+    );
+  }
+
   return (
     <div
       className={`shrink-0 bg-no-repeat ${className}`}

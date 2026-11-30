@@ -610,9 +610,8 @@ export function HeroStage({
                       top: `calc(${flavour.can.y} * var(--u))`,
                       width: `calc(${canCrop.widthDesignPx} * var(--u))`,
                       height: `calc(${canCrop.heightDesignPx} * var(--u))`,
-                      backgroundImage: `url(${flavour.sheetUrl})`,
-                      backgroundSize: `calc(${canCrop.bgSizeDesignPx} * var(--u)) calc(${canCrop.bgSizeDesignPx} * var(--u))`,
-                      backgroundPosition: `calc(${canCrop.bgPosXDesignPx} * var(--u)) calc(${canCrop.bgPosYDesignPx} * var(--u))`,
+                      backgroundImage: `url(${flavour.canUrl})`,
+                      backgroundSize: '100% 100%',
                     }}
                   />
                 </div>

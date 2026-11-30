@@ -134,9 +134,9 @@ export function ShopDrawer({
                 <div
                   className="h-28 w-14 shrink-0 bg-no-repeat"
                   style={{
-                    backgroundImage: `url(${activeFlavour.sheetUrl})`,
-                    backgroundSize: `${(2048 * 56) / activeFlavour.boxes[0].w}px ${(2048 * 56) / activeFlavour.boxes[0].w}px`,
-                    backgroundPosition: `${(-activeFlavour.boxes[0].x * 56) / activeFlavour.boxes[0].w}px ${(-activeFlavour.boxes[0].y * 56) / activeFlavour.boxes[0].w}px`,
+                    backgroundImage: `url(${activeFlavour.canUrl})`,
+                    backgroundSize: '100% auto',
+                    backgroundPosition: 'center top',
                   }}
                   aria-hidden="true"
                 />

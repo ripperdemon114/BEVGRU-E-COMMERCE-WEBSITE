@@ -29,6 +29,8 @@ export interface FlavourSpec {
   readonly backdrop: string;
   readonly accent: string;
   readonly sheetUrl: string;
+  /** High-resolution can cut-out (same crop as boxes[0]); use for every can render. */
+  readonly canUrl: string;
   readonly productUrl: string;
   readonly pricePack6: number;
   readonly volumeLabel: string;
@@ -63,6 +65,7 @@ export const FLAVOURS: readonly FlavourSpec[] = [
     backdrop: '#C2B0DC',
     accent: '#5B3A82',
     sheetUrl: '/assets/sheets/grape.webp',
+    canUrl: '/assets/cans/grape.webp',
     productUrl: 'https://bevgru.com/products/hubba-grape',
     pricePack6: 949,
     volumeLabel: '6 × 320 ml cans · Zero Sugar · Zero Caffeine',
@@ -93,6 +96,7 @@ export const FLAVOURS: readonly FlavourSpec[] = [
     backdrop: '#B4D58A',
     accent: '#3F6212',
     sheetUrl: '/assets/sheets/lemon.webp',
+    canUrl: '/assets/cans/lemon.webp',
     productUrl: 'https://bevgru.com/products/lemon-love',
     pricePack6: 949,
     volumeLabel: '6 × 320 ml cans · Zero Sugar · Zero Caffeine',
@@ -123,6 +127,7 @@ export const FLAVOURS: readonly FlavourSpec[] = [
     backdrop: '#F3DA8A',
     accent: '#7C2D12',
     sheetUrl: '/assets/sheets/passion.webp',
+    canUrl: '/assets/cans/passion.webp',
     productUrl: 'https://bevgru.com/products/poppy-passion-fruit',
     pricePack6: 949,
     volumeLabel: '6 × 320 ml cans · Zero Sugar · Zero Caffeine',
@@ -153,6 +158,7 @@ export const FLAVOURS: readonly FlavourSpec[] = [
     backdrop: '#F2AFC0',
     accent: '#881337',
     sheetUrl: '/assets/sheets/apple.webp',
+    canUrl: '/assets/cans/apple.webp',
     productUrl: 'https://bevgru.com/products/snappy-apple',
     pricePack6: 949,
     volumeLabel: '6 × 320 ml cans · Zero Sugar · Zero Caffeine',

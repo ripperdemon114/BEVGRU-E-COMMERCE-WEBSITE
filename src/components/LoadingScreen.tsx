@@ -22,8 +22,8 @@ export function LoadingScreen({ visible, onComplete }: LoadingScreenProps) {
 
     // Preload all 4 WebP sprite sheets in parallel while choreography runs
     let imagesLoaded = 0;
-    const totalImages = FLAVOURS.length;
-    FLAVOURS.forEach((fl) => {
+    const totalImages = FLAVOURS.length * 2;
+    FLAVOURS.flatMap((fl) => [fl.sheetUrl, fl.canUrl]).forEach((src) => {
       const img = new Image();
       img.onload = () => {
         imagesLoaded += 1;
@@ -31,7 +31,7 @@ export function LoadingScreen({ visible, onComplete }: LoadingScreenProps) {
       img.onerror = () => {
         imagesLoaded += 1;
       };
-      img.src = fl.sheetUrl;
+      img.src = src;
     });
 
     const finish = () => {
